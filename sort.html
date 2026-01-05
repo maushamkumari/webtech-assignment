@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    let a = prompt("Enter first number:");
+    let b = prompt("Enter second number:");
+    let c = prompt("Enter third number:");
+
+    a = Number(a);
+    b = Number(b);
+    c = Number(c);
+
+    let result;
+
+    if (a >= b && a >= c) {
+        if (b >= c) {
+            result = a + ", " + b + ", " + c;
+        } else {
+            result = a + ", " + c + ", " + b;
+        }
+    } else if (b >= a && b >= c) {
+        if (a >= c) {
+            result = b + ", " + a + ", " + c;
+        } else {
+            result = b + ", " + c + ", " + a;
+        }
+    } else {
+        if (a >= b) {
+            result = c + ", " + a + ", " + b;
+        } else {
+            result = c + ", " + b + ", " + a;
+        }
+    }
+
+    alert("Sorted numbers (Descending Order): " + result);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    let a = prompt("Enter first number:");
+    let b = prompt("Enter second number:");
+
+    a = Number(a);
+    b = Number(b);
+
+    let diffA, diffB;
+
+    if (a > 100) {
+        diffA = a - 100;
+    } else {
+        diffA = 100 - a;
+    }
+
+    if (b > 100) {
+        diffB = b - 100;
+    } else {
+        diffB = 100 - b;
+    }
+
+    if (diffA < diffB) {
+        alert(a + " is closer to 100");
+    } else if (diffB < diffA) {
+        alert(b + " is closer to 100");
+    } else {
+        alert("Both numbers are equally close to 100");
+    }
+</script>
+
+</body>
+</html>

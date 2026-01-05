@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    let secretNumber = 7;   // you can change this
+    let guess = prompt("Guess the number:");
+    guess = Number(guess);
+
+    if (guess > secretNumber) {
+        alert("Your guess is too high");
+    } else if (guess < secretNumber) {
+        alert("Your guess is too low");
+    } else {
+        alert("Correct! You guessed the right number");
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    let age = prompt("Enter your age:");
+    let price;
+
+    age = Number(age);
+
+    if (age < 12) {
+        price = 5;
+    } else if (age < 18) {
+        price = 10;
+    } else if (age < 60) {
+        price = 20;
+    } else {
+        price = 15;
+    }
+
+    alert("Ticket Price is: " + price);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            img {
+                margin: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://images.pexels.com/photos/298246/pexels-photo-298246.jpeg?cs=srgb&dl=nature-field-flowers-298246.jpg&fm=jpg" alt="Nature Image">
+
+    <div class="content">
+        <h2>Beautiful Nature</h2>
+        <p>
+            Nature gives us fresh air, water, and a peaceful environment.
+            This webpage shows an image with text using HTML and CSS.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

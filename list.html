@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image List</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            background: white;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            margin-right: 15px;
+        }
+
+        p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Fruits List</h2>
+
+<ul>
+    <li>
+        <img src="data:image/jpeg;base64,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" alt="Apple">
+        <p>Apple</p>
+    </li>
+    <li>
+        <img src="https://www.bing.com/th/id/OIP.OeOKEyU8sHeSThcUsPKS6QHaF2?w=244&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Banana">
+        <p>Banana</p>
+    </li>
+    <li>
+        <img src="https://www.bing.com/th/id/OIP.LmfIvpXdte3MLfcytdeE5wHaHa?w=193&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Orange">
+        <p>Orange</p>
+    </li>
+    <li>
+        <img src="https://www.bing.com/th/id/OIP.1k8xFIKxetqg__rB3vHtCQHaFF?w=274&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Mango">
+        <p>Mango</p>
+    </li>
+</ul>
+
+</body>
+</html>
